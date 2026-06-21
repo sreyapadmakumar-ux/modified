@@ -1,0 +1,21 @@
+{
+  "name": "recircle-backend",
+  "version": "1.0.0",
+  "description": "ReCircle - Sustainable Tech Marketplace Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["marketplace", "recycling", "eco-friendly", "electronics"],
+  "author": "ReCircle Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "body-parser": "^2.3.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "sharp": "^0.35.2"
+  }
+}
